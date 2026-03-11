@@ -1,0 +1,39 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/himalayan_recipe" />
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Himalayan Recipe Book"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"
+        android:textColor="@android:color/black"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your favorite source for best food recipes"
+        android:layout_marginTop="8dp"
+        android:textColor="@android:color/darker_gray"
+        android:textAlignment="center"/>
+
+    <Button
+        android:id="@+id/btnStartCooking"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Start cooking"
+        android:layout_marginTop="24dp"/>
+</LinearLayout>
